@@ -7,8 +7,8 @@ if prix < 0 or heure < 0 or heure > 23:
 
 elif heure >= 20 or heure < 6:
     prix_payer = prix * 1.5
-    print(f"A payer : {prix_payer:.2f} DH")
+    print(f"a payer : {prix_payer:.2f} DH")
 
 else:
-    print(f"À payer : {prix:.2f} DH")
+    print(f"a  payer : {prix:.2f} DH")
 
