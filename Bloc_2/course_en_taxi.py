@@ -11,4 +11,4 @@ elif heure >= 20 or heure < 6:
 
 else:
     print(f"a  payer : {prix:.2f} DH")
-
+    print(f"a payer : {prix:.2f} DH")
